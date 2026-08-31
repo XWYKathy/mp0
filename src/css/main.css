@@ -1,1 +1,43 @@
-/* Your CSS here. */
+body {
+    margin: 0;
+    background-color: white;
+    font-family: Arial, sans-serif;
+  }
+  
+  .card {
+    width: 850px;
+    min-height: 650px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #6b6b6b;
+    color: white;
+    text-align: center;
+  }
+  
+  .card img {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .card h1 {
+    margin-top: 25px;
+    margin-bottom: 20px;
+  }
+  
+  .email {
+    text-align: center;
+    font-style: italic;
+  }
+  
+  .card a {
+    display: inline-block;
+    margin: 15px 0 25px;
+  }
+  
+  .bio {
+    text-align: left;
+  }
+  
+  .bio p {
+    line-height: 1.4;
+  }
